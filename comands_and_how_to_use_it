@@ -1,0 +1,30 @@
+ffmpeg -i "D:\YouTube\ishowspeedmakemefamousplease\ishowspeed.mp4" -vcodec libx264 -profile:v high -level 4.2 -crf 18 -preset slow -acodec aac -b:a 384k -ar 48000 -s 1080x1920 -r 30 -movflags faststart -pix_fmt yuv420p "D:\YouTube\ishowspeedmakemefamousplease\ishowspeed_youtubeshort.mp4"
+
+------------------------------------------------------
+and this command is to compress from vp09 to mp4:
+ffmpeg -i "D:\YouTube\pooljum.vp09" -c:v libx264 -crf 23 -preset medium -c:a aac -b:a 128k "D:\YouTube\pooljump.mp4"
+
+
+
+change text location of the file and coppy paste in cmd:
+ffmpeg -i "D:\YouTube\pooljum.mp4" -vcodec libx264 -profile:v high -level 4.2 -crf 18 -preset slow -acodec aac -b:a 384k -ar 48000 -s 1080x1920 -r 30 -movflags faststart -pix_fmt yuv420p "D:\YouTube\pooljump_short.mp4"
+
+compression for youtube shorts:
+ffmpeg -i "D:\YouTube\board_fly\video_cover.mp4" ^
+-vcodec libx264 -profile:v high -level 4.2 ^
+-crf 18 -preset slow ^
+-acodec aac -b:a 320k -ar 48000 ^
+-s 1080x1920 -r 30 ^
+-movflags +faststart -pix_fmt yuv420p ^
+"D:\YouTube\board_fly\video_cover1.mp4"
+
+
+compression for 2800x1000 site video cover:
+ffmpeg -i "D:\YouTube\board_fly\video_cover.mp4" ^
+-vcodec libx264 -profile:v high -level 4.2 ^
+-crf 18 -preset slow ^
+-acodec aac -b:a 320k -ar 48000 ^
+-s 2800x1000 -r 30 ^
+-movflags +faststart -pix_fmt yuv420p ^
+"D:\YouTube\board_fly\video_cover11.mp4"
+
